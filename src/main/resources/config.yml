@@ -1,0 +1,23 @@
+title: "POHMELIECRAFT.MOM"
+site: "pohmeliecraft.mom"
+donate-site: "pohmeliecraft.fun"
+
+# Группы: название, цвет ника и префикс в чате/табе
+groups:
+  default: {name: "Игрок", color: "&7", prefix: ""}
+  vip: {name: "Вип", color: "&a", prefix: "&a[Вип] "}
+  premium: {name: "Премиум", color: "&6", prefix: "&6[Премиум] "}
+  kuzya: {name: "КУЗЯ", color: "&d", prefix: "&d[КУЗЯ] "}
+  media: {name: "Медиа", color: "&c", prefix: "&c[Медиа] "}
+  moderator: {name: "Модератор", color: "&9", prefix: "&9[Модер] "}
+  admin: {name: "Админ", color: "&4", prefix: "&4[Админ] "}
+
+# Список серверов. Первая строка — градиент (MiniMessage), вторая — случайная шутка.
+motd:
+  line1: "<bold><gradient:#ff3d71:#ffb300:#00e5ff:#b388ff>POHMELIECRAFT.MOM</gradient></bold>"
+  jokes:
+    - "<gray>pohmeliecraft.mom бля к сожалению мы открылись"
+    - "<gray>Сервер для тех, у кого утро добрым не бывает"
+    - "<gray>Заходи, тут похмелье, кубики и КУЗЯ"
+    - "<gray>Мы открылись. Извиняться не будем"
+    - "<gray>Выжить можно. Протрезветь — вряд ли"
