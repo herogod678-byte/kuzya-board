@@ -1,0 +1,14 @@
+name: KuzyaBoard
+version: 1.0.0
+main: ru.kuzya.board.KuzyaBoard
+api-version: '1.21'
+description: Скорборд, таб, чат, MOTD и иконка сервера
+softdepend: [KuzyaShop, KuzyaRegions, LuckPerms]
+commands:
+  scoreboard:
+    description: "Включить или выключить скорборд"
+    aliases: [sb, board]
+    usage: "/scoreboard"
+permissions:
+  kboard.chat.color:
+    default: op
